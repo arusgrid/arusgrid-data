@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-28",
     "coverage": [
       "MY",
       "SG",
@@ -44813,26 +44813,31 @@
       "lat": 24.4539,
       "lng": 54.3773,
       "coords_precision": "city",
-      "stage": "under_construction",
+      "stage": "commissioning",
       "stage_history": [
         {
           "stage": "under_construction",
           "date": "2025-10-16",
           "source": "https://www.thenationalnews.com/business/2025/12/05/stargate-uaes-first-phase-to-be-completed-in-third-quarter-of-2026/"
+        },
+        {
+          "stage": "commissioning",
+          "date": "2026-12-08",
+          "source": "https://khaznadatacenters.com/press-release/g42-completes-major-construction-milestone-at-uae-us-ai-campus"
         }
       ],
       "phases": [
         {
           "label": "Phase 1 (first 200MW of the 1GW cluster)",
           "mw": 200,
-          "stage": "under_construction",
+          "stage": "commissioning",
           "target": "2026"
         }
       ],
       "power": {
         "planned_mw": 200,
         "live_mw": null,
-        "mw_basis": "total_power"
+        "mw_basis": "unstated"
       },
       "power_cost": {
         "usd_per_kwh": null,
@@ -44865,12 +44870,12 @@
         {
           "name": "OpenAI",
           "type": "ai_lab",
-          "status": "confirmed",
+          "status": "reported",
           "role": "compute_user",
-          "mw": 200,
-          "scope": "first 200MW phase of the 1GW Stargate UAE cluster, due Q3 2026",
-          "as_of": "2025-12-05",
-          "basis": "OpenAI's own release announces a 1GW Stargate UAE cluster in Abu Dhabi with 200MW to go live in 2026, partners G42, Oracle, Nvidia, Cisco and SoftBank. Khazna, ArusGrid operator, is named by Mubadala's CEO as the builder of the first 200MW phase, due Q3 2026.",
+          "mw": null,
+          "scope": "partner announced in May 2025, current share of the 200MW not disclosed",
+          "as_of": "2026-12-08",
+          "basis": "OpenAI's May 2025 release announced a 1GW Stargate UAE cluster with a first 200MW due live in 2026. On 8 December 2026 G42 told The National that the commercial model for that capacity has changed and that the campus will serve multiple hyperscale customers. No source gives OpenAI's current share or says its workloads are running.",
           "source": {
             "url": "https://openai.com/index/introducing-stargate-uae/",
             "title": "Introducing Stargate UAE",
@@ -44878,21 +44883,21 @@
             "publisher": "OpenAI"
           },
           "second_source": {
-            "url": "https://www.thenationalnews.com/business/2025/12/05/stargate-uaes-first-phase-to-be-completed-in-third-quarter-of-2026/",
-            "title": "Stargate UAE's first phase to be completed in third quarter of 2026",
-            "date": "2025-12-05",
+            "url": "https://www.thenationalnews.com/future/technology/2026/12/08/uaeus-ai-campus-completes-two-buildings-for-first-200-megawatts/",
+            "title": "UAE–US AI Campus: Two completed buildings to generate 200 megawatts",
+            "date": "2026-12-08",
             "publisher": "The National"
           }
         },
         {
           "name": "Oracle",
           "type": "hyperscaler",
-          "status": "confirmed",
+          "status": "reported",
           "role": "compute_user",
           "mw": null,
-          "scope": "co-operator of the cluster with OpenAI",
-          "as_of": "2025-05-22",
-          "basis": "G42's launch statement, quoted verbatim by Gulf Business, says 'Stargate UAE will be built by G42 and operated by OpenAI and Oracle'. Oracle is also named as a partner in OpenAI's own release. Khazna's 2025-10-14 release says it delivers the infrastructure layer for Stargate UAE.",
+          "scope": "operator announced with OpenAI in May 2025, current role not disclosed",
+          "as_of": "2026-12-08",
+          "basis": "The May 2025 launch statement said G42 would build Stargate UAE and that OpenAI and Oracle would operate it. On 8 December 2026 G42 told The National that the commercial model for that capacity has changed. No source confirms Oracle's current role.",
           "source": {
             "url": "https://gulfbusiness.com/g42-openai-oracle-nvidia-to-build-stargate-uae/",
             "title": "Stargate UAE: G42, OpenAI, Oracle, NVIDIA, SoftBank, Cisco to build AI cluster",
@@ -44900,10 +44905,10 @@
             "publisher": "Gulf Business"
           },
           "second_source": {
-            "url": "https://khaznadatacenters.com/press-release/khazna-data-centers-to-add-over-1gw-hyperscale-capacity-across-multiple-countries-by-2030/",
-            "title": "Khazna Data Centers to Add Over 1GW Hyperscale Capacity Across Multiple Countries By 2030",
-            "date": "2025-10-14",
-            "publisher": "Khazna Data Centers"
+            "url": "https://www.thenationalnews.com/future/technology/2026/12/08/uaeus-ai-campus-completes-two-buildings-for-first-200-megawatts/",
+            "title": "UAE–US AI Campus: Two completed buildings to generate 200 megawatts",
+            "date": "2026-12-08",
+            "publisher": "The National"
           }
         }
       ],
@@ -44993,10 +44998,16 @@
           "title": "UAE–US AI Campus: Two completed buildings to generate 200 megawatts",
           "date": "2026-12-08",
           "publisher": "The National"
+        },
+        {
+          "url": "https://khaznadatacenters.com/press-release/g42-completes-major-construction-milestone-at-uae-us-ai-campus",
+          "title": "G42 completes major construction milestone at UAE-US AI Campus",
+          "date": "2026-12-08",
+          "publisher": "Khazna Data Centers"
         }
       ],
-      "last_verified": "2026-12-22",
-      "notes": "THE HIGHEST-PROFILE GULF PROJECT AND THE ONE MOST LIKELY TO BE MISREPORTED. Recorded here as the 200MW first phase only. NO SITE HAS EVER BEEN PUBLISHED beyond the emirate, across two verification passes, so the pin is Abu Dhabi centroid at city precision and should be tightened the moment a location appears. The 200MW carries no stated basis. It sits inside a planned 1GW cluster which itself sits inside a 5GW campus programme, and neither the 1GW nor the 5GW is recorded because they have no sites. THE US$30BN FIGURE BELONGS TO THE CAMPUS PROGRAMME, NOT TO THIS PHASE, and is deliberately not recorded as facility capex. OpenAI and Oracle operate the compute rather than leasing space in a conventional sense, so their client edges describe control of the workload rather than a standard colocation tenancy. Nvidia and Cisco are equipment partners and are not recorded as clients. Completion was targeted for Q3 2026, the current quarter, and no confirmation, energisation or delay source exists as of today. [refresh 2026-09-26] As of 2026-09-11 the first 200MW was still 'due online this year', so the Q3 target has no go-live source. Reuters reports the 5GW campus is being split across several emirates, with Ras Al Khaimah and Fujairah mountain sites and underground builds under consideration after the March strikes. [audit 2026-09-26] Mubadala said the 200MW phase would be ready in Q3 2026; no go-live source found by 26 Sep. G42 describes a 1GW total facility with a 200MW phase, so the 200MW is tagged total power until an IT-load figure appears. Reuters (11 Sep) reports the wider programme is being spread across several emirates; G42 says specifics are under continuous review. Checked 2026-10-12, first nothing_new. The Q3 2026 target for the first 200MW has passed and no source confirms it live. [2026-10-19] Epoch AI satellite imagery shows land clearing for buildings 1 and 2 from 9 June 2025, with both partly built by 16 November 2025. Each building appears to be about 100MW. [2026-10-19] G42 said in October 2025 that civil, structural and architectural works were well advanced, MEP design was being finalised and the first mechanical systems had arrived on site. [2026-10-23] Khazna's chief commercial officer told Khaleej Times (13 Aug 2026) that two 100MW data centre buildings on the UAE-US AI Campus had been enclosed within about 12 months of the announcement. Equipment had been placed on their roofs and installation was under way inside. He said Khazna remained on track to hand over capacity to end users in 2026. He named power generation, transmission and distribution to the site as dependencies outside Khazna's buildings. No energisation or go-live date is given, so the stage holds. The article does not use the Stargate name. [2026-10-23] Khazna's first ESG report (October 2026) says it assessed medium and long term exposure to extreme heat, flooding and water stress for the initial 200MW development at the UAE-US AI Campus. Khaleej Times reports that the findings shaped the site layout, drainage, cooling systems and equipment choices. The article does not name the cooling type or say whether closed-loop cooling is used. [2026-11-09] Platform design target, not site specific. Khazna's first ESG report, as reported by TradeArabia (8 Oct 2026), says new GCC facilities are designed to run at a PUE of 1.5 or below. The UAE-US AI Campus is not named in that article, so no design PUE is set on the row. [2026-12-19] Khazna announced at GITEX on 8 Dec 2026 that construction is complete on the two buildings delivering the first 200MW at the UAE-US AI Campus, and that the project has entered commissioning, with mobilisation for the next phase starting. Commissioning tests power, cooling and backup systems before handover, so no go-live is confirmed and the stage holds at under construction. [2026-12-19] CLIENT CHECK. G42 told The National (8 Dec 2026) that the capacity originally envisaged for Stargate UAE remains part of phase one and work continues, but that what has evolved is the commercial model for that capacity. No detail is given and OpenAI and Oracle are not described as current users, so the held client edges should be reviewed against the next G42, OpenAI or Oracle statement.",
+      "last_verified": "2026-12-28",
+      "notes": "THE HIGHEST-PROFILE GULF PROJECT AND THE ONE MOST LIKELY TO BE MISREPORTED. Recorded here as the 200MW first phase only. NO SITE HAS EVER BEEN PUBLISHED beyond the emirate, across two verification passes, so the pin is Abu Dhabi centroid at city precision and should be tightened the moment a location appears. The 200MW carries no stated basis. It sits inside a planned 1GW cluster which itself sits inside a 5GW campus programme, and neither the 1GW nor the 5GW is recorded because they have no sites. THE US$30BN FIGURE BELONGS TO THE CAMPUS PROGRAMME, NOT TO THIS PHASE, and is deliberately not recorded as facility capex. OpenAI and Oracle operate the compute rather than leasing space in a conventional sense, so their client edges describe control of the workload rather than a standard colocation tenancy. Nvidia and Cisco are equipment partners and are not recorded as clients. Completion was targeted for Q3 2026, the current quarter, and no confirmation, energisation or delay source exists as of today. [refresh 2026-09-26] As of 2026-09-11 the first 200MW was still 'due online this year', so the Q3 target has no go-live source. Reuters reports the 5GW campus is being split across several emirates, with Ras Al Khaimah and Fujairah mountain sites and underground builds under consideration after the March strikes. [audit 2026-09-26] Mubadala said the 200MW phase would be ready in Q3 2026; no go-live source found by 26 Sep. G42 describes a 1GW total facility with a 200MW phase, so the 200MW is tagged total power until an IT-load figure appears. Reuters (11 Sep) reports the wider programme is being spread across several emirates; G42 says specifics are under continuous review. Checked 2026-10-12, first nothing_new. The Q3 2026 target for the first 200MW has passed and no source confirms it live. [2026-10-19] Epoch AI satellite imagery shows land clearing for buildings 1 and 2 from 9 June 2025, with both partly built by 16 November 2025. Each building appears to be about 100MW. [2026-10-19] G42 said in October 2025 that civil, structural and architectural works were well advanced, MEP design was being finalised and the first mechanical systems had arrived on site. [2026-10-23] Khazna's chief commercial officer told Khaleej Times (13 Aug 2026) that two 100MW data centre buildings on the UAE-US AI Campus had been enclosed within about 12 months of the announcement. Equipment had been placed on their roofs and installation was under way inside. He said Khazna remained on track to hand over capacity to end users in 2026. He named power generation, transmission and distribution to the site as dependencies outside Khazna's buildings. No energisation or go-live date is given, so the stage holds. The article does not use the Stargate name. [2026-10-23] Khazna's first ESG report (October 2026) says it assessed medium and long term exposure to extreme heat, flooding and water stress for the initial 200MW development at the UAE-US AI Campus. Khaleej Times reports that the findings shaped the site layout, drainage, cooling systems and equipment choices. The article does not name the cooling type or say whether closed-loop cooling is used. [2026-11-09] Platform design target, not site specific. Khazna's first ESG report, as reported by TradeArabia (8 Oct 2026), says new GCC facilities are designed to run at a PUE of 1.5 or below. The UAE-US AI Campus is not named in that article, so no design PUE is set on the row. [2026-12-19] Khazna announced at GITEX on 8 Dec 2026 that construction is complete on the two buildings delivering the first 200MW at the UAE-US AI Campus, and that the project has entered commissioning, with mobilisation for the next phase starting. Commissioning tests power, cooling and backup systems before handover, so no go-live is confirmed and the stage holds at under construction. [2026-12-19] CLIENT CHECK. G42 told The National (8 Dec 2026) that the capacity originally envisaged for Stargate UAE remains part of phase one and work continues, but that what has evolved is the commercial model for that capacity. No detail is given and OpenAI and Oracle are not described as current users, so the held client edges should be reviewed against the next G42, OpenAI or Oracle statement. [2026-12-28] Stage moved to commissioning, dated 8 Dec 2026, on Khazna's own release. This replaces the 19 Dec decision to hold at under construction. Commissioning does not mean live, so live MW stays blank. MW basis moved from total power to unstated. Khazna calls the 200MW compute capacity, and no source, including G42's Oct 2025 release, defines it as facility power or IT load. OpenAI and Oracle moved from confirmed to reported, and the 200MW held against OpenAI was removed, because G42 says the commercial model has changed and gives no allocation.",
       "contractors": [
         {
           "name": "ALEC Data Center Solutions",
@@ -49314,10 +49325,22 @@
           "target": null
         },
         {
-          "label": "M-VAULT 6, 7, 8 combined",
-          "mw": 44,
+          "label": "M-VAULT 6",
+          "mw": 24,
+          "stage": "under_construction",
+          "target": "2027"
+        },
+        {
+          "label": "M-VAULT 7",
+          "mw": 16,
           "stage": "financing_closed",
-          "target": null
+          "target": "2028"
+        },
+        {
+          "label": "M-VAULT 8",
+          "mw": 4,
+          "stage": "commissioning",
+          "target": "2026"
         }
       ],
       "power": {
@@ -49480,8 +49503,8 @@
           "publisher": "MEEZA"
         }
       ],
-      "last_verified": "2026-12-25",
-      "notes": "Site not disclosed. Meeza is headquartered in QSTP Free Zone, Doha and its five existing buildings are all in greater Doha, so city precision is used. Meeza's 2026 to 07 to 30 release says M-VAULT 6, 7 and 8 'are expected to deliver approximately 44 MW of additional capacity' and 'more than triple its current data centre capacity to over 60 MW'. MW basis unstated by the source. Per-building split unpublished. The 8MW lease (DCD 2026 to 09 to 07, over QAR 1 billion) is 'from an upcoming data center campus', so it belongs to these buildings; the 6MW lease (2025 to 10 to 28, over QAR 750 million) likewise. The 4MW expansion delivered 2026 to 06 to 21 sits in an existing building and belongs to the M-VAULT 1 to 5 row. The Estithmar Holding disclosure of 2026 to 09 to 24 awards Elegancia a design and build contract worth more than QAR 500 million for one M-VAULT building in two phases, scope running from site preparation to handover, with no building number, site or dates, so it does not evidence a construction start and the stage holds at financing_closed. The QAR 1.6 billion Dukhan facility follows a QAR 800 million facility in August 2025. Verify the Estithmar award on the QSE disclosure feed (ticker IGRD) before merge. An 8MW hyperscaler lease from an upcoming campus was announced on 7 Sep 2026; the source does not tie it to M-VAULT 6 to 8. [2026-10-13] QNA (2026-09-24) says the Elegancia award covers one new data centre in two construction phases. No dated construction start found, so the stage holds. [2026-10-18] Meeza's FY2025 results name M-VAULT 6 as a 24MW campus at Um Garn under construction, first 6MW by end 2027, and M-VAULT 7 as 16MW at Qatar Science and Technology Park, construction due to start in 2026. M-VAULT 8 is not mentioned, so 40 of the 44MW held is placed. (MEEZA, 2026-02-23) [2026-10-20] The stage date is the first dated evidence of work, not the start date. On 28 Jul 2026 Meeza said MV6 substructure was above ground with foundations and ground floor works almost complete, and MV8 was due for delivery and commissioning in Q4 2026. The actual start date is not given. [2026-10-20] Meeza's Q2 2026 deck gives M-VAULT 6 at 24MW (RFS Q4 2027), M-VAULT 7 at 16MW (RFS Q1 2028) and M-VAULT 8 at 4MW (RFS Q4 2026). That places all 44MW held. MV7 Stage 4 design is complete and its power is secured, with no supplier named. MV6 has initial design approvals. [2026-10-20] On the H1 2026 call the CFO said 6MW of MV6 is sold and a further 8MW is in final stages, MV6 and MV7 are hyperscaler buildings, the first 8MW of MV7 is close to signing, and 1.6MW of the non-hyperscale MV8 is sold. The MV7 general contractor was out to tender with award expected in August 2026, capex over QAR 400 million. The Elegancia award of 24 Sep 2026 may be this MV7 contract, but no source names the building, our inference. [2026-10-24] QNA (24 Sep 2026) gives the Meeza data centre construction award as more than QAR 500 million. The contractor's full name is Elegancia Contracting and Industries, a subsidiary of Estithmar Holding QPSC. The release does not name the building, its MW or a completion date. [2026-10-30] Meeza's Q3 2026 deck (29 Oct 2026) gives start dates and phases per building. M-VAULT 6 (24MW) started in Q4 2025, is in construction and targets RFS in Q4 2027. M-VAULT 7 (16MW) started in Q3 2026, is in mobilisation and targets RFS in Q1 2028. M-VAULT 8 (4MW) started in Feb 2026, is in commissioning and targets RFS in Q4 2026. The proposed stage date of Feb 2026 is the M-VAULT 8 start, the first start given to the month. The M-VAULT 6 start in Q4 2025 is earlier but is given only to the quarter. [2026-10-30] As of Sep 2026 Meeza says M-VAULT 8 construction is complete and commissioning is ongoing. The M-VAULT 7 general contractor has been appointed, but the deck does not name it. This fits, but does not prove, the Elegancia award of 24 Sep 2026. M-VAULT 6 superstructure is nearly complete and its power supply is confirmed, with no supplier named. [2026-10-30] Meeza's Q3 2026 deck places the record QAR 1 billion hyperscaler lease for 8MW in M-VAULT 7. The deck also targets more than 60MW of total capacity by 2029, at an investment of about QAR 2 billion. [2026-11-04] Checked 2026-11-04, first nothing_new. [2026-11-05] Progress on the Q3 2026 results call (29 Oct 2026, transcript posted 2 Nov 2026). The CEO said M-VAULT 8 (4MW) is being commissioned and should be operational by the end of November 2026 at the latest. M-VAULT 6 is finishing its civil works. M-VAULT 7 is mobilising. The CFO said close to 2MW of M-VAULT 8's 4MW is sold, with revenue from that building to start in Q4 2026. The CEO called M-VAULT 7 an 18MW data centre, against 16MW in the Q2 and Q3 decks, so the 44MW held is unchanged. No contractor, power supplier or land detail was given. [2026-12-08] Not tied to a building. On 2 Dec 2026 MEEZA announced a QAR 444 million lease with an unnamed global hyperscaler for 3.6MW of operational data centre capacity. The release does not name the M-VAULT building or the lease term. M-VAULT 8 (4MW) was due to go live by end November 2026, but the release does not say the 3.6MW sits there, so no client or stage change is made. [2026-12-25] Re-checked 2026-12-25, second nothing_new, no fresh source found (2026-12-25).",
+      "last_verified": "2026-12-28",
+      "notes": "Site not disclosed. Meeza is headquartered in QSTP Free Zone, Doha and its five existing buildings are all in greater Doha, so city precision is used. Meeza's 2026 to 07 to 30 release says M-VAULT 6, 7 and 8 'are expected to deliver approximately 44 MW of additional capacity' and 'more than triple its current data centre capacity to over 60 MW'. MW basis unstated by the source. Per-building split unpublished. The 8MW lease (DCD 2026 to 09 to 07, over QAR 1 billion) is 'from an upcoming data center campus', so it belongs to these buildings; the 6MW lease (2025 to 10 to 28, over QAR 750 million) likewise. The 4MW expansion delivered 2026 to 06 to 21 sits in an existing building and belongs to the M-VAULT 1 to 5 row. The Estithmar Holding disclosure of 2026 to 09 to 24 awards Elegancia a design and build contract worth more than QAR 500 million for one M-VAULT building in two phases, scope running from site preparation to handover, with no building number, site or dates, so it does not evidence a construction start and the stage holds at financing_closed. The QAR 1.6 billion Dukhan facility follows a QAR 800 million facility in August 2025. Verify the Estithmar award on the QSE disclosure feed (ticker IGRD) before merge. An 8MW hyperscaler lease from an upcoming campus was announced on 7 Sep 2026; the source does not tie it to M-VAULT 6 to 8. [2026-10-13] QNA (2026-09-24) says the Elegancia award covers one new data centre in two construction phases. No dated construction start found, so the stage holds. [2026-10-18] Meeza's FY2025 results name M-VAULT 6 as a 24MW campus at Um Garn under construction, first 6MW by end 2027, and M-VAULT 7 as 16MW at Qatar Science and Technology Park, construction due to start in 2026. M-VAULT 8 is not mentioned, so 40 of the 44MW held is placed. (MEEZA, 2026-02-23) [2026-10-20] The stage date is the first dated evidence of work, not the start date. On 28 Jul 2026 Meeza said MV6 substructure was above ground with foundations and ground floor works almost complete, and MV8 was due for delivery and commissioning in Q4 2026. The actual start date is not given. [2026-10-20] Meeza's Q2 2026 deck gives M-VAULT 6 at 24MW (RFS Q4 2027), M-VAULT 7 at 16MW (RFS Q1 2028) and M-VAULT 8 at 4MW (RFS Q4 2026). That places all 44MW held. MV7 Stage 4 design is complete and its power is secured, with no supplier named. MV6 has initial design approvals. [2026-10-20] On the H1 2026 call the CFO said 6MW of MV6 is sold and a further 8MW is in final stages, MV6 and MV7 are hyperscaler buildings, the first 8MW of MV7 is close to signing, and 1.6MW of the non-hyperscale MV8 is sold. The MV7 general contractor was out to tender with award expected in August 2026, capex over QAR 400 million. The Elegancia award of 24 Sep 2026 may be this MV7 contract, but no source names the building, our inference. [2026-10-24] QNA (24 Sep 2026) gives the Meeza data centre construction award as more than QAR 500 million. The contractor's full name is Elegancia Contracting and Industries, a subsidiary of Estithmar Holding QPSC. The release does not name the building, its MW or a completion date. [2026-10-30] Meeza's Q3 2026 deck (29 Oct 2026) gives start dates and phases per building. M-VAULT 6 (24MW) started in Q4 2025, is in construction and targets RFS in Q4 2027. M-VAULT 7 (16MW) started in Q3 2026, is in mobilisation and targets RFS in Q1 2028. M-VAULT 8 (4MW) started in Feb 2026, is in commissioning and targets RFS in Q4 2026. The proposed stage date of Feb 2026 is the M-VAULT 8 start, the first start given to the month. The M-VAULT 6 start in Q4 2025 is earlier but is given only to the quarter. [2026-10-30] As of Sep 2026 Meeza says M-VAULT 8 construction is complete and commissioning is ongoing. The M-VAULT 7 general contractor has been appointed, but the deck does not name it. This fits, but does not prove, the Elegancia award of 24 Sep 2026. M-VAULT 6 superstructure is nearly complete and its power supply is confirmed, with no supplier named. [2026-10-30] Meeza's Q3 2026 deck places the record QAR 1 billion hyperscaler lease for 8MW in M-VAULT 7. The deck also targets more than 60MW of total capacity by 2029, at an investment of about QAR 2 billion. [2026-11-04] Checked 2026-11-04, first nothing_new. [2026-11-05] Progress on the Q3 2026 results call (29 Oct 2026, transcript posted 2 Nov 2026). The CEO said M-VAULT 8 (4MW) is being commissioned and should be operational by the end of November 2026 at the latest. M-VAULT 6 is finishing its civil works. M-VAULT 7 is mobilising. The CFO said close to 2MW of M-VAULT 8's 4MW is sold, with revenue from that building to start in Q4 2026. The CEO called M-VAULT 7 an 18MW data centre, against 16MW in the Q2 and Q3 decks, so the 44MW held is unchanged. No contractor, power supplier or land detail was given. [2026-12-08] Not tied to a building. On 2 Dec 2026 MEEZA announced a QAR 444 million lease with an unnamed global hyperscaler for 3.6MW of operational data centre capacity. The release does not name the M-VAULT building or the lease term. M-VAULT 8 (4MW) was due to go live by end November 2026, but the release does not say the 3.6MW sits there, so no client or stage change is made. [2026-12-25] Re-checked 2026-12-25, second nothing_new, no fresh source found (2026-12-25). [2026-12-28] Phases split by building from Meeza's Q3 2026 deck (29 Oct 2026). M-VAULT 6 is in construction, M-VAULT 8 is in commissioning. M-VAULT 7 is in mobilisation, so its stage stays at financing closed. The row stage does not change.",
       "contractors": [
         {
           "name": "Elegancia Contracting and Industries",
